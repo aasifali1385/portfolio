@@ -107,7 +107,6 @@ function renderResume(me) {
                 <div class="rs-item">
                     <div class="rs-item-title">${esc(ed.degree || '')}</div>
                     <div class="rs-item-sub">${meta(ed.school, ed.location, ed.period)}</div>
-                    ${ed.grade ? `<div class="rs-item-sub">${esc(ed.grade)}</div>` : ''}
                 </div>`).join('');
 
     // Contact details in the sidebar

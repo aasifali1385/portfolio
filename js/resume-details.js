@@ -86,34 +86,41 @@ renderResume({
         // Website only (not in the .tex / PDF)
         {
             name: "Indo Berlin German School",
+            tech: "Flutter, Dart",
             link: "https://play.google.com/store/apps/details?id=com.indoberlin.germanschool",
             points: [
                 "German learning app for Indo Berlin German School students.",
-                "AI-powered voice calls and chat let learners practise speaking and writing German."
+                "AI-powered voice calls let learners practise speaking German.",
+                "AI chat gives them writing practice at any time."
             ]
         },
         {
             name: "Henry Harvin LMS",
+            tech: "Flutter, Dart",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.learner.henry_harvin_learning",
             points: [
                 "Learning management app where Henry Harvin students follow their courses.",
+                "Gives students one place for their classes, content and progress.",
                 "25K+ downloads on Google Play."
             ]
         },
         {
             name: "Henry Harvin Chat",
-            tech: "Socket.IO, Meta messaging APIs",
+            tech: "Flutter, Dart, Socket.IO, Meta messaging APIs",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.hhchat",
             points: [
                 "Lets counsellors message leads and manage every conversation from one app.",
-                "Sends messages through Meta's messaging APIs, with live updates over Socket.IO."
+                "Sends messages through Meta's messaging APIs.",
+                "Live updates over Socket.IO, with reconnection on weak networks."
             ]
         },
         {
             name: "Virtual Card Holder",
+            tech: "Flutter, Dart",
             link: "https://play.google.com/store/apps/details?id=com.aa.credit.card.wallet",
             points: [
-                "My own app (MindTap Labs) to store and manage cards virtually in one place.",
+                "My own app (MindTap Labs) to store cards virtually in one place.",
+                "Users can view and manage their cards anytime without carrying them.",
                 "10K+ downloads on Google Play."
             ]
         },
@@ -131,7 +138,7 @@ renderResume({
         },
         {
             name: "PetZoo",
-            tech: "Kotlin, MVVM, Google Maps API, Firebase, Razorpay",
+            tech: "Android, Kotlin, MVVM, Google Maps API, Firebase, Razorpay",
             year: "2023",
             link: BASE_URL + "petzoo/",
             points: [
@@ -147,15 +154,13 @@ renderResume({
             degree: "Master of Computer Applications (MCA)",
             school: "Chandigarh University",
             location: "Punjab, India",
-            period: "2022",
-            grade: "CGPA: 8.45"
+            period: "2022 · CGPA: 8.45"
         },
         {
             degree: "Bachelor of Computer Applications (BCA)",
             school: "Disha Bharti College",
             location: "Saharanpur, India",
-            period: "2020",
-            grade: ""
+            period: "2020"
         }
     ],
 
