@@ -83,40 +83,39 @@ renderResume({
     ],
 
     projects: [
-        // Website only (not in the .tex / PDF)
         {
             name: "Indo Berlin German School",
-            tech: "Flutter, Dart",
+            tech: "Flutter, Dart, BLoC, REST APIs, Firebase Auth., Firebase Cloud Messaging",
             link: "https://play.google.com/store/apps/details?id=com.indoberlin.germanschool",
             points: [
-                "German learning app for Indo Berlin German School students.",
-                "AI-powered voice calls let learners practise speaking German.",
-                "AI chat gives them writing practice at any time."
+                "German learning app for German Learner students.",
+                "AI-powered voice calls and chats let learners practise speaking German.",
+                "Interactive learning through engaging games & lessons."
             ]
         },
         {
-            name: "Henry Harvin LMS",
-            tech: "Flutter, Dart",
+            name: "Henry Harvin LMS, 25K+ Downloads",
+            tech: "Flutter, Dart, Modular Project, REST APIs, Pusher, Firebase Cloud Messaging",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.learner.henry_harvin_learning",
             points: [
                 "Learning management app where Henry Harvin students follow their courses.",
                 "Gives students one place for their classes, content and progress.",
-                "25K+ downloads on Google Play."
+                "Group chats, Personalized Jobs apply and complete e-learning platform."
             ]
         },
         {
             name: "Henry Harvin Chat",
-            tech: "Flutter, Dart, Socket.IO, Meta messaging APIs",
+            tech: "Flutter, Dart, REST APIs, Pusher, Meta Messaging APIs, Firebase Cloud Messaging",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.hhchat",
             points: [
                 "Lets counsellors message leads and manage every conversation from one app.",
-                "Sends messages through Meta's messaging APIs.",
-                "Live updates over Socket.IO, with reconnection on weak networks."
+                "Sends messages through Meta's messaging APIs. to leads Whatsapp",
+                "Live updates over Pusher, send predefined Meta's templates and send/receive image & docs."
             ]
         },
         {
-            name: "Virtual Card Holder",
-            tech: "Flutter, Dart",
+            name: "Virtual Card Holder, 5K+ Downloads",
+            tech: "Flutter, Dart, Hive Database, Local Auth",
             link: "https://play.google.com/store/apps/details?id=com.aa.credit.card.wallet",
             points: [
                 "My own app (MindTap Labs) to store cards virtually in one place.",
@@ -124,22 +123,19 @@ renderResume({
                 "10K+ downloads on Google Play."
             ]
         },
-        // Also in the .tex / PDF
         {
             name: "Fluent German Club",
-            tech: "Flutter, Dart, Firebase",
-            year: "2024",
+            tech: "Flutter, Dart, Modular Project, Firebase Firestore",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.fluentgermanclub",
             points: [
-                "Cross-platform German learning app with interactive lessons and quizzes.",
-                "Progress syncs across devices with Firebase, and lessons work offline.",
-                "Firebase sign-in and in-app purchases for premium content."
+                "German learning app with interactive lessons flipping cards, matching words, and quizzes.",
+                "Daily missions, challenge/events, leaderboard, and user achievements & statistics",
+                "Firebase sign-in, progress syncs with Firebase, and lessons work offline."
             ]
         },
         {
             name: "PetZoo",
-            tech: "Android, Kotlin, MVVM, Google Maps API, Firebase, Razorpay",
-            year: "2023",
+            tech: "Android, Kotlin, MVVM, REST APIs, Google Maps API, Firebase Cloud Messaging, Razorpay",
             link: BASE_URL + "petzoo/",
             points: [
                 "Location-based Android app that connects users with nearby pets.",
