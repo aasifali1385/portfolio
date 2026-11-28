@@ -20,11 +20,11 @@ renderResume({
     about: [
         "**Application Developer** with **" + EXPERIENCE + "** of experience. I started out building " +
         "**native Android** apps in **Java**, moved to **Kotlin**, and now build cross-platform apps with **Flutter**.",
-        "I have launched **30+ native Android apps** and **10+ Flutter apps** on **Google Play**, and " +
-        "**5+ Flutter apps** on the **Apple App Store**, across travel, healthcare, e-commerce, EdTech, fintech," +
+        "I have launched **30+ native Android apps** and **10+ Flutter apps** on **Google Play Store**, and " +
+        "**5+ iOS Flutter apps** on the **Apple App Store**, across travel, healthcare, e-commerce, EdTech, fintech," +
         "logistics and delivery, astrology, HR and productivity, chat support and CRM, billing, pet care and gaming.",
         "I work with **Clean Architecture**, **MVVM**, **REST APIs** (**Retrofit**, **Dio**, **http**), **Firebase**, " +
-        "**payment gateways**, Flutter state management (**GetX**, **Bloc**, **Provider**, **Riverpod**) and " +
+        "**payment gateways**, Flutter state management (**GetX**, **BLoC**, **Provider**, **Riverpod**) and " +
         "scalable **real-time features** (**Pusher**, **Socket.IO / WebSockets**, **Firebase listeners**), and " +
         "focus on clean, maintainable code and stable apps through **crash monitoring** and root-cause fixes."
     ],
@@ -36,12 +36,11 @@ renderResume({
             location: "Noida, India",
             period: "Aug 2024 - Present",
             points: [
-                "Designed and developed internal HR Management System and CRM mobile apps in Flutter using GetX for state management, routing and dependency injection, giving HR and sales teams a single mobile tool for daily operations.",
-                "Integrated backend RESTful APIs for employee records, attendance, lead tracking and follow-ups, with structured error handling, loading states and form validation for a reliable user experience.",
-                "Built and shipped language learning apps featuring interactive lessons, quizzes and real-time progress sync with Firebase, keeping learner data consistent across devices.",
-                "Applied Bloc and GetX state management patterns to separate UI from business logic, making screens predictable, testable and easier to extend with new course content.",
-                "Developed real-time messaging for the Henry Harvin Chat app using Socket.IO, handling live message delivery, socket connection lifecycle and reconnection on unstable networks.",
-                "Reduced app crash rate by 30% by monitoring Firebase Crashlytics and fixing the top root causes by user impact, improving app stability."
+                "Built internal HR and CRM apps in Flutter with GetX, used daily by HR and sales teams.",
+                "Shipped language learning apps (Fluent German Club, Kazumi Japanese School, Indo Berlin German School) with lessons, quizzes and real-time progress sync.",
+                "Built real-time chat for counsellors in Henry Harvin Chat with Socket.IO, including reconnection on weak networks.",
+                "Kept screens testable and easy to extend by separating UI from logic with Bloc and GetX.",
+                "Cut the app crash rate by 30% by fixing the top Firebase Crashlytics issues."
             ]
         },
         {
@@ -50,11 +49,11 @@ renderResume({
             location: "Lucknow, India",
             period: "Aug 2023 - Jul 2024",
             points: [
-                "Delivered 10+ client Android apps end to end across travel, astrology, hotel booking, e-commerce and trading domains, from requirement analysis to Google Play Store release.",
-                "Set up Clean Architecture with modular Kotlin projects (data, domain and presentation layers), enabling code reuse across client apps and faster delivery of new features.",
-                "Implemented the networking layer with Retrofit and Kotlin Coroutines, and local persistence with the Room database for offline support and faster screen loads.",
-                "Scheduled reliable background tasks such as data sync and reminders with WorkManager, respecting Android battery and background-execution limits.",
-                "Integrated payment gateways (Razorpay, Stripe) for secure in-app checkout, and third-party SDKs including Google Maps API and Firebase for location, analytics and push notifications."
+                "Delivered 10+ client apps end to end, from requirements to Play Store release, including Super Astrologer, Look Book Cabs, PetZoo and BitGrow.",
+                "Set up Clean Architecture in modular Kotlin projects, so code was reused across client apps.",
+                "Built the data layer with Retrofit, Coroutines and Room for offline support and faster screens.",
+                "Ran background sync and reminders with WorkManager.",
+                "Integrated Razorpay and Stripe payments, Google Maps and Firebase."
             ]
         },
         {
@@ -63,11 +62,10 @@ renderResume({
             location: "Lucknow, India",
             period: "Apr 2022 - Jun 2023",
             points: [
-                "Developed client Android apps for HR management, e-commerce, health & nutrition and education businesses, translating client requirements into working features.",
-                "Wrote features in Kotlin following the MVVM architecture with Android Jetpack components (ViewModel, LiveData, Navigation) for lifecycle-aware, maintainable code.",
-                "Implemented Firebase Authentication for secure user sign-in and Cloud Firestore for real-time cloud data sync.",
-                "Added Firebase Cloud Messaging (FCM) push notifications to keep users informed about orders, updates and reminders, improving user engagement.",
-                "Consumed REST APIs, built responsive UI layouts and fixed bugs to keep Google Play Store releases stable."
+                "Built client apps for healthcare, education and e-commerce, including CureBy, Aarogya City Hospital, Educloud and Docdresses.",
+                "Wrote Kotlin features with MVVM and Jetpack (ViewModel, LiveData, Navigation).",
+                "Added Firebase sign-in, Firestore sync and push notifications (FCM).",
+                "Connected REST APIs, built responsive layouts and fixed bugs for stable Play Store releases."
             ]
         }
     ],
@@ -90,32 +88,33 @@ renderResume({
             name: "Indo Berlin German School",
             link: "https://play.google.com/store/apps/details?id=com.indoberlin.germanschool",
             points: [
-                "German language learning app",
-                "AI-powered calls and chat to practise speaking and writing German"
+                "German learning app for Indo Berlin German School students.",
+                "AI-powered voice calls and chat let learners practise speaking and writing German."
             ]
         },
         {
             name: "Henry Harvin LMS",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.learner.henry_harvin_learning",
             points: [
-                "Learning management app for Henry Harvin students",
-                "25K+ downloads on Google Play"
+                "Learning management app where Henry Harvin students follow their courses.",
+                "25K+ downloads on Google Play."
             ]
         },
         {
             name: "Henry Harvin Chat",
+            tech: "Socket.IO, Meta messaging APIs",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.hhchat",
             points: [
-                "Messaging app for counsellors to send and manage messages to leads",
-                "Built on Meta's messaging APIs"
+                "Lets counsellors message leads and manage every conversation from one app.",
+                "Sends messages through Meta's messaging APIs, with live updates over Socket.IO."
             ]
         },
         {
             name: "Virtual Card Holder",
             link: "https://play.google.com/store/apps/details?id=com.aa.credit.card.wallet",
             points: [
-                "Keeps your cards in one place, so you can manage them virtually",
-                "10K+ downloads on Google Play"
+                "My own app (MindTap Labs) to store and manage cards virtually in one place.",
+                "10K+ downloads on Google Play."
             ]
         },
         // Also in the .tex / PDF
@@ -125,10 +124,9 @@ renderResume({
             year: "2024",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.fluentgermanclub",
             points: [
-                "Built a cross-platform German language learning app in Flutter with interactive lessons and quizzes.",
-                "Implemented learner progress tracking with cloud sync via Firebase, so progress carries over across devices.",
-                "Added offline mode support so learners can continue lessons without an internet connection.",
-                "Set up Firebase Authentication, in-app purchases for premium content and real-time data storage."
+                "Cross-platform German learning app with interactive lessons and quizzes.",
+                "Progress syncs across devices with Firebase, and lessons work offline.",
+                "Firebase sign-in and in-app purchases for premium content."
             ]
         },
         {
@@ -137,10 +135,9 @@ renderResume({
             year: "2023",
             link: BASE_URL + "petzoo/",
             points: [
-                "Built a location-based Android app in Kotlin that connects users with nearby pets, following the MVVM architecture.",
-                "Used the Google Maps API for real-time nearby pet discovery with map markers based on user location.",
-                "Consumed REST APIs to load dynamic content such as pet listings, details and categories.",
-                "Integrated Razorpay payments and Firebase push notifications to drive transactions and user engagement."
+                "Location-based Android app that connects users with nearby pets.",
+                "Google Maps shows pets near the user; listings load from REST APIs.",
+                "Razorpay payments and Firebase push notifications."
             ]
         }
     ],

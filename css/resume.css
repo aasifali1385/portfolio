@@ -232,3 +232,32 @@
     color: var(--pv-text);
     font-weight: 500;
 }
+
+/* Experience: company · place · dates in semi-bold */
+.rs-job-sub {
+    font-weight: 500;
+}
+
+/* Experience: dates and place on the right, like the PDF */
+.rs-split {
+    align-items: baseline;
+    column-gap: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* A long name wraps; the date or place stays on the right */
+.rs-split > span:first-child {
+    min-width: 0;
+}
+
+.rs-split .rs-right {
+    flex-shrink: 0;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.rs-item-title .rs-right {
+    color: var(--pv-muted);
+    font-size: .875rem;
+}

@@ -77,8 +77,8 @@ function renderResume(me) {
 
     const jobs = list(me.jobs).map((job) => `
                 <div class="rs-item">
-                    <div class="rs-item-title">${esc(job.role || '')}</div>
-                    <div class="rs-item-sub">${meta(job.company, job.location, job.period)}</div>
+                    <div class="rs-item-title rs-split"><span>${esc(job.role || '')}</span><span class="rs-right">${esc(job.period || '')}</span></div>
+                    <div class="rs-item-sub rs-job-sub rs-split"><span>${esc(job.company || '')}</span><span class="rs-right">${esc(job.location || '')}</span></div>
                     ${points(job.points)}
                 </div>`).join('');
 
