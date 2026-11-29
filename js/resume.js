@@ -40,7 +40,7 @@ function renderResume(me) {
     // "Company · Place · Dates", leaving out empty parts
     const meta = (...parts) => parts.filter(Boolean).map(esc).join(' · ');
     const points = (items) => list(items).length
-        ? `<ul class="rs-points">${list(items).map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`
+        ? `<ul class="rs-points">${list(items).map((p) => `<li>${bold(esc(p))}</li>`).join('')}</ul>`
         : '';
 
     const initials = (me.name || '').split(/\s+/).map((word) => word[0] || '').join('').slice(0, 2).toUpperCase();

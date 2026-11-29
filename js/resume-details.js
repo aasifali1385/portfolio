@@ -32,15 +32,15 @@ renderResume({
     jobs: [
         {
             role: "Application Developer",
-            company: "Henry Harvin Education",
+            company: "Henry Harvin Education LLP",
             location: "Noida, India",
             period: "Aug 2024 - Present",
             points: [
-                "Built internal HR and CRM apps in Flutter with GetX, used daily by HR and sales teams.",
-                "Shipped language learning apps (Fluent German Club, Kazumi Japanese School, Indo Berlin German School) with lessons, quizzes and real-time progress sync.",
-                "Built real-time chat for counsellors in Henry Harvin Chat with Socket.IO, including reconnection on weak networks.",
-                "Kept screens testable and easy to extend by separating UI from logic with Bloc and GetX.",
-                "Cut the app crash rate by 30% by fixing the top Firebase Crashlytics issues."
+                "Built internal HR and CRM apps in Flutter with **GetX**, supporting daily workflows for employees and sales teams.",
+                "Developed Henry Harvin LMS for students to access and manage learning activities, and Hydra Task for efficient daily task management and productivity.",
+                "Shipped language **learning apps** (Fluent German Club, Kazumi Japanese School, Indo Berlin German School) with lessons, quizzes and real-time progress sync.",
+                "Built **real-time chat** for counsellors in Henry Harvin Chat using **Meta APIs** and REST APIs.",
+                "Designed maintainable and scalable application architectures by separating UI and business logic using **BLoC** and **GetX**."
             ]
         },
         {
@@ -49,11 +49,10 @@ renderResume({
             location: "Lucknow, India",
             period: "Aug 2023 - Jul 2024",
             points: [
-                "Delivered 10+ client apps end to end, from requirements to Play Store release, including Super Astrologer, Look Book Cabs, PetZoo and BitGrow.",
-                "Set up Clean Architecture in modular Kotlin projects, so code was reused across client apps.",
-                "Built the data layer with Retrofit, Coroutines and Room for offline support and faster screens.",
-                "Ran background sync and reminders with WorkManager.",
-                "Integrated Razorpay and Stripe payments, Google Maps and Firebase."
+                "**Delivered 10+ client apps** end to end, from requirements to **Play Store release**, including Super Astrologer, Look Book Cabs, PetZoo and BitGrow.",
+                "Set up **MVVM** in modular Kotlin projects, so code was reused across client apps.",
+                "Built the data layer with **Retrofit**, **Coroutines** and **Room** for offline support and faster screens.",
+                "Integrated **Razorpay**, **Stripe** and more payments, **Google Maps** and Firebase."
             ]
         },
         {
@@ -63,9 +62,9 @@ renderResume({
             period: "Apr 2022 - Jun 2023",
             points: [
                 "Built client apps for healthcare, education and e-commerce, including CureBy, Aarogya City Hospital, Educloud and Docdresses.",
-                "Wrote Kotlin features with MVVM and Jetpack (ViewModel, LiveData, Navigation).",
-                "Added Firebase sign-in, Firestore sync and push notifications (FCM).",
-                "Connected REST APIs, built responsive layouts and fixed bugs for stable Play Store releases."
+                "Wrote Kotlin features with **MVVM** and Jetpack (**ViewModel, LiveData, Navigation**).",
+                "Added **Firebase sign-in, Firestore sync** and **push notifications (FCM)**.",
+                "Connected **REST APIs**, built responsive layouts and fixed bugs for stable **Play Store releases**."
             ]
         }
     ],
@@ -77,7 +76,7 @@ renderResume({
         {group: "Flutter", items: ["GetX", "Bloc", "Provider", "Riverpod", "Dio", "http"]},
         {group: "Architecture", items: ["Clean Architecture", "MVVM", 'MVC', "Modular projects"]},
         {group: "Real-time", items: ["Pusher", "Socket.IO / WebSockets", "Firebase listeners"]},
-        {group: "Firebase", items: ["Authentication", "Cloud Firestore", "Cloud Messaging (FCM)", "Crashlytics", "Analytics"]},
+        {group: "Firebase", items: ["Authentication", "Cloud Firestore",'Realtime Database', 'Hosting', "Cloud Messaging (FCM)", "Analytics"]},
         {group: "Integrations", items: ["REST APIs", "Razorpay", "Stripe", "In-app purchases", "Google Maps API", "Meta messaging APIs"]},
         {group: "Tools & Publishing", items: ["Git", "Android Studio", "Google Play Console", "Apple App Store publishing"]}
     ],
