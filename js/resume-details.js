@@ -21,7 +21,7 @@ renderResume({
         "**Application Developer** with **" + EXPERIENCE + "** of experience. I started out building " +
         "**native Android** apps in **Java**, moved to **Kotlin**, and now build cross-platform apps with **Flutter**.",
         "I have launched **30+ native Android apps** and **10+ Flutter apps** on **Google Play Store**, and " +
-        "**5+ iOS Flutter apps** on the **Apple App Store**, across travel, healthcare, e-commerce, EdTech, fintech," +
+        "**5+ iOS Flutter apps** on the **Apple App Store**, across travel, healthcare, e-commerce, EdTech, fintech, " +
         "logistics and delivery, astrology, HR and productivity, chat support and CRM, billing, pet care and gaming.",
         "I work with **Clean Architecture**, **MVVM**, **REST APIs** (**Retrofit**, **Dio**, **http**), **Firebase**, " +
         "**payment gateways**, Flutter state management (**GetX**, **BLoC**, **Provider**, **Riverpod**) and " +
@@ -87,7 +87,7 @@ renderResume({
             tech: "Flutter, Dart, BLoC, REST APIs, Firebase Auth., Firebase Cloud Messaging",
             link: "https://play.google.com/store/apps/details?id=com.indoberlin.germanschool",
             points: [
-                "German learning app for German Learner students.",
+                "German learning app for students learning German.",
                 "AI-powered voice calls and chats let learners practise speaking German.",
                 "Interactive learning through engaging games & lessons."
             ]
@@ -99,7 +99,7 @@ renderResume({
             points: [
                 "Learning management app where Henry Harvin students follow their courses.",
                 "Gives students one place for their classes, content and progress.",
-                "Group chats, Personalized Jobs apply and complete e-learning platform."
+                "Group chats, personalised job applications and a complete e-learning platform."
             ]
         },
         {
@@ -108,8 +108,8 @@ renderResume({
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.hhchat",
             points: [
                 "Lets counsellors message leads and manage every conversation from one app.",
-                "Sends messages through Meta's messaging APIs. to leads Whatsapp",
-                "Live updates over Pusher, send predefined Meta's templates and send/receive image & docs."
+                "Sends messages to leads on WhatsApp through Meta's messaging APIs.",
+                "Live updates over Pusher, send predefined Meta templates and send/receive images & documents."
             ]
         },
         {
@@ -118,8 +118,7 @@ renderResume({
             link: "https://play.google.com/store/apps/details?id=com.aa.credit.card.wallet",
             points: [
                 "My own app (MindTap Labs) to store cards virtually in one place.",
-                "Users can view and manage their cards anytime without carrying them.",
-                "10K+ downloads on Google Play."
+                "Users can view and manage their cards anytime without carrying them."
             ]
         },
         {
@@ -127,8 +126,8 @@ renderResume({
             tech: "Flutter, Dart, Modular Project, Firebase Firestore",
             link: "https://play.google.com/store/apps/details?id=com.henryharvin.fluentgermanclub",
             points: [
-                "German learning app with interactive lessons flipping cards, matching words, and quizzes.",
-                "Daily missions, challenge/events, leaderboard, and user achievements & statistics",
+                "German learning app with interactive lessons: flip cards, word matching and quizzes.",
+                "Daily missions, challenges/events, leaderboard, and user achievements & statistics.",
                 "Firebase sign-in, progress syncs with Firebase, and lessons work offline."
             ]
         },
