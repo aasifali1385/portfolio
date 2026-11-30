@@ -14,13 +14,13 @@ renderResume({
     photo: "",
     location: "Noida, India",
     experience: EXPERIENCE,
-    cv: "resume/Aasif-Ali-Resume.pdf",
+    cv: "resume/Aasif-Ali-Application-Developer.pdf",
 
     // Wrap words in **...** to make them bold
     about: [
         "**Application Developer** with **" + EXPERIENCE + "** of experience. I started out building " +
-        "**native Android** apps in **Java**, moved to **Kotlin**, and now build cross-platform apps with **Flutter**.",
-        "I have launched **30+ native Android apps** and **10+ Flutter apps** on **Google Play Store**, and " +
+        "**native Android** apps in **Java**, moved to **Kotlin**, and am now building cross-platform apps with **Flutter**.",
+        "I have launched **20+ native Android apps** and **20+ Flutter apps** on **Google Play Store**, and " +
         "**5+ iOS Flutter apps** on the **Apple App Store**, across travel, healthcare, e-commerce, EdTech, fintech, " +
         "logistics and delivery, astrology, HR and productivity, chat support and CRM, billing, pet care and gaming.",
         "I work with **Clean Architecture**, **MVVM**, **REST APIs** (**Retrofit**, **Dio**, **http**), **Firebase**, " +
@@ -37,10 +37,9 @@ renderResume({
             period: "Aug 2024 - Present",
             points: [
                 "Built internal HR and CRM apps in Flutter with **GetX**, supporting daily workflows for employees and sales teams.",
-                "Developed Henry Harvin LMS for students to access and manage learning activities, and Hydra Task for efficient daily task management and productivity.",
-                "Shipped language **learning apps** (Fluent German Club, Kazumi Japanese School, Indo Berlin German School) with lessons, quizzes and real-time progress sync.",
-                "Built **real-time chat** for counsellors in Henry Harvin Chat using **Meta APIs** and REST APIs.",
-                "Designed maintainable and scalable application architectures by separating UI and business logic using **BLoC** and **GetX**."
+                "Developed Henry Harvin LMS for students to manage their learning, and Hydra Task for daily task management.",
+                "Shipped language **learning apps** (Fluent German Club, Kazumi Japanese School, Indo Berlin German School) with **BLoC**, featuring lessons, quizzes and real-time progress sync.",
+                "Built **real-time chat** for counsellors in Henry Harvin Chat using **Meta APIs** and REST APIs."
             ]
         },
         {
@@ -70,11 +69,9 @@ renderResume({
     ],
 
     skills: [
-        {group: "Languages", items: ["Kotlin", "Java", "Dart", "SQL"]},
-        {group: "Platforms", items: ["Android", "Flutter", "iOS (via Flutter)"]},
-        {group: "Android", items: ["Android SDK", "Jetpack Compose", "Jetpack (ViewModel, LiveData, Navigation)", "Coroutines & Flow", "Retrofit", "Room", "Hilt", "WorkManager"]},
-        {group: "Flutter", items: ["GetX", "Bloc", "Provider", "Riverpod", "Dio", "http"]},
-        {group: "Architecture", items: ["Clean Architecture", "MVVM", 'MVC', "Modular projects"]},
+        {group: "Platforms & Languages", items: ["Android", "Flutter", "iOS (via Flutter)", "Kotlin", "Java", "Dart", "SQL"]},
+        {group: "Android & Flutter", items: ["Android SDK", "Jetpack Compose", "Jetpack (ViewModel, LiveData, Navigation)", "Coroutines & Flow", "Retrofit", "Room", "Hilt", "WorkManager", "Dio", "http"]},
+        {group: "Architecture & State Management", items: ["Clean Architecture", "MVVM", "MVC", "Modular projects", "GetX", "BLoC", "Provider", "Riverpod"]},
         {group: "Real-time", items: ["Pusher", "Socket.IO / WebSockets", "Firebase listeners"]},
         {group: "Firebase", items: ["Authentication", "Cloud Firestore",'Realtime Database', 'Hosting', "Cloud Messaging (FCM)", "Analytics"]},
         {group: "Integrations", items: ["REST APIs", "Razorpay", "Stripe", "In-app purchases", "Google Maps API", "Meta messaging APIs"]},
