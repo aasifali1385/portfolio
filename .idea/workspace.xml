@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9e415aef-83d1-42b0-85da-600707265dee" name="Changes" comment="Updated 'About Me' section">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/resume-details.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/resume-details.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/resume/Aasif-Ali-Resume.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resume/Aasif-Ali-Resume.tex" beforeDir="false" afterPath="$PROJECT_DIR$/resume/Aasif-Ali-Resume.tex" afterDir="false" />
-    </list>
+    <list default="true" id="9e415aef-83d1-42b0-85da-600707265dee" name="Changes" comment="Updated 'About Me' section" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -279,7 +274,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796024506142</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="Updated 'About Me' section">
+      <option name="closed" value="true" />
+      <created>1796034256094</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1796034256094</updated>
+    </task>
+    <option name="localTasksCounter" value="28" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
