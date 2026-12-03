@@ -4,11 +4,24 @@
  * Markup comes from appStoreCardHtml() in js/app-card.js.
  */
 
+/* Cards per row: 1 on phones, 2 on tablets, 3 on desktop.
+   --gap-width is the row's gap (set on .ftgkle in style.css). */
 .as-item {
-    flex: 0 1 440px;
-    max-width: 100%;
+    flex: 0 0 100%;
     min-width: 0;
     scroll-snap-align: start;
+}
+
+@media screen and (min-width: 600px) {
+    .as-item {
+        flex-basis: calc((100% - var(--gap-width)) / 2);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .as-item {
+        flex-basis: calc((100% - 2 * var(--gap-width)) / 3);
+    }
 }
 
 .as-card {
