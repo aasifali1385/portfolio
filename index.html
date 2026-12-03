@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="css/preview.css">
     <link rel="stylesheet" href="css/resume.css">
+    <link rel="stylesheet" href="css/app-store-card.css">
     <script src="js/header.js"></script>
     <script src="js/app-card.js"></script>
     <script src="js/resume.js"></script>
@@ -40,16 +41,22 @@
     <script src="js/apps/others.js"></script>
 </div>
 
+<!-- iOS Apps tab: App Store style cards, in js/apps/ios-apps.js -->
+<div id="iosPanel" hidden>
+    <script src="js/apps/ios-apps.js"></script>
+</div>
+
 <!-- About Me tab: your details are in js/resume-details.js -->
 <div id="aboutPanel" hidden>
     <script src="js/resume-details.js"></script>
 </div>
 
 <script>
-    // Games / Apps / About Me tabs
+    // Games / Apps / iOS Apps / About Me tabs
     const tabs = {
         games: {button: document.getElementById('gamesTab'), panel: document.getElementById('gamesPanel')},
         apps: {button: document.getElementById('appsTab'), panel: document.getElementById('appsPanel')},
+        ios: {button: document.getElementById('iosTab'), panel: document.getElementById('iosPanel')},
         about: {button: document.getElementById('aboutTab'), panel: document.getElementById('aboutPanel')}
     };
 
@@ -70,7 +77,7 @@
         tabs[key].button.addEventListener('click', () => showTab(key));
     }
 
-    // Preview pages link back with #games or #about to open that tab (#resume still works)
+    // Preview pages link back with #games, #ios or #about to open that tab (#resume still works)
     const startTab = location.hash.slice(1) === 'resume' ? 'about' : location.hash.slice(1);
     if (startTab in tabs) showTab(startTab);
 </script>

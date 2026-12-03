@@ -80,7 +80,49 @@ function appCardHtml(app) {
 </div>`;
 }
 
-function addSection(title, apps) {
+/*
+ * App Store style card (light mode), for addIosSection().
+ *
+ * iOS app fields:
+ *   name         App name (required)
+ *   subtitle     Line under the name, e.g. "Internships with Certificate"
+ *   link         App Store URL the card opens (required)
+ *   icon         Icon URL, 48x48 (required)
+ *   icon2x       Sharper icon for high-DPI screens (optional)
+ *   screenshots  Three screenshot URLs (required)
+ *   screenshots2x  Sharper screenshots for high-DPI screens, same order (optional)
+ */
+function appStoreCardHtml(app) {
+    const esc = escapeHtml;
+    const srcset = (x1, x2) => x2 ? `srcset="${esc(x2)} 2x"` : `srcset="${esc(x1)}"`;
+    const shots2x = app.screenshots2x || [];
+
+    const shots = (app.screenshots || []).map((src, i) => `
+                <div class="as-shot"><img src="${esc(src)}" ${srcset(src, shots2x[i])} alt="" loading="lazy"></div>`).join('');
+
+    return `
+<div class="as-item" role="listitem">
+    <a class="as-card" href="${esc(app.link)}">
+        <div class="as-top">
+            <div class="as-icon"><img src="${esc(app.icon)}" ${srcset(app.icon, app.icon2x)} alt="" loading="lazy"></div>
+            <div class="as-meta">
+                <span class="as-title">${esc(app.name)}</span>
+                <span class="as-subtitle">${esc(app.subtitle || '')}</span>
+            </div>
+            <span class="as-view">View</span>
+        </div>
+        <div class="as-shots">${shots}
+        </div>
+    </a>
+</div>`;
+}
+
+// A section of App Store style cards (see appStoreCardHtml for the fields)
+function addIosSection(title, apps) {
+    addSection(title, apps, appStoreCardHtml);
+}
+
+function addSection(title, apps, cardHtml = appCardHtml) {
     const html = `
 <c-wiz class="SSPGKf glB9Ve">
     <div class="T4LgNb">
@@ -95,7 +137,7 @@ function addSection(title, apps) {
                                 </header>
                                 <div>
                                     <div class="ftgkle">
-                                        <div class="fUEl2e">${apps.map(appCardHtml).join('')}
+                                        <div class="fUEl2e">${apps.map(cardHtml).join('')}
                                         </div>
                                     </div>
                                 </div>

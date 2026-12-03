@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9e415aef-83d1-42b0-85da-600707265dee" name="Changes" comment="Updated 'About Me' section">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/games/mindtap-studios.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/games/mindtap-studios.js" afterDir="false" />
-    </list>
+    <list default="true" id="9e415aef-83d1-42b0-85da-600707265dee" name="Changes" comment="Updated 'About Me' section" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -26,12 +23,12 @@
     &quot;assignee&quot;: &quot;aasif3008&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/aasifali1385/portfolio.git&quot;,
-    &quot;accountId&quot;: &quot;157a2b96-a9e2-4c95-9d48-0aec48431ada&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/aasifali1385/portfolio.git",
+    "accountId": "846b0a6e-7ac6-4c79-a2fc-a02bb95c207c"
   }
-}</component>
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2
 }</component>
