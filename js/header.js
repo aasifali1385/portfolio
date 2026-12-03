@@ -68,7 +68,7 @@ function renderHeader({root = './', tab = 'apps', links = false} = {}) {
                               fill="#34A853"/>
                     </g>
                 </svg>
-                <span aria-hidden="true">Google Play</span></span>
+                <span aria-hidden="true" style="letter-spacing: -0.3px">Google Play</span></span>
                 </span></a>
 
             <!-- Tabs -->
