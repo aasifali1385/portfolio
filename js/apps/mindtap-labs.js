@@ -11,8 +11,8 @@ addSection("MindTap Labs", [
         name: "नमाज का तरीका - Namaz in Hindi",
         developer: "MindTap Labs",
         link: "https://play.google.com/store/apps/details?id=com.aa.namaz",
-        banner: "https://play-lh.googleusercontent.com/1MoBphbfS-qglVSAcSY-gFmHgiPWPHnZFwi-Rd04dw0Da4M33r7_QBMkX1ueGNP1SA=w416-h235-rw",
-        banner2x: "https://play-lh.googleusercontent.com/1MoBphbfS-qglVSAcSY-gFmHgiPWPHnZFwi-Rd04dw0Da4M33r7_QBMkX1ueGNP1SA=w832-h470-rw",
+        banner: "https://play-lh.googleusercontent.com/pcsb/AEecphamNsW5GIZvZ-f9iSHf74r5-_u5U6t-vU5HPOW9T5-B9SrOujKlIGhgDTutSxx2vmQfDhfK-1e02S9t3vGDNeJVL_XctoM=w416-h235-rw",
+        banner2x: "https://play-lh.googleusercontent.com/pcsb/AEecphamNsW5GIZvZ-f9iSHf74r5-_u5U6t-vU5HPOW9T5-B9SrOujKlIGhgDTutSxx2vmQfDhfK-1e02S9t3vGDNeJVL_XctoM=w832-h470-rw",
         icon: "https://play-lh.googleusercontent.com/5aPecdbMeraz-bLw3TFYBuQgjf4Da1QZBwTz8oF9QVzAMb-BR2V-UCLWkP0aAWhXNA=s64-rw",
         icon2x: "https://play-lh.googleusercontent.com/5aPecdbMeraz-bLw3TFYBuQgjf4Da1QZBwTz8oF9QVzAMb-BR2V-UCLWkP0aAWhXNA=s128-rw",
         rating: "4.6"
