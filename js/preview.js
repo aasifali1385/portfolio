@@ -30,7 +30,7 @@ function renderPreview(app) {
         .replace(/"/g, '&quot;');
 
     const ratedFor = app.ratedFor || '3+';
-    document.title = `${app.name} - Android Apps by Aasif Ali`;
+    document.title = `${app.name} - Apps by Aasif Ali`;
 
     // Stats row: rating, downloads, age rating
     const stats = [];
